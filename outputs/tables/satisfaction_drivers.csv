@@ -1,0 +1,22 @@
+feature,raw_effect,std_beta,abs_std_beta,importance_pct,r2_drop
+positive_delay_min,-0.0539,-0.4484,0.4484,47.17,0.397
+order_issue,-1.3149,-0.416,0.416,41.3,0.3476
+delivery_time_min,-0.0125,-0.1712,0.1712,6.95,0.0585
+discount_pct,0.0113,0.1034,0.1034,2.55,0.0215
+distance_km,-0.0249,-0.0813,0.0813,1.54,0.0129
+courier_experience_months,0.0017,0.0348,0.0348,0.29,0.0024
+food_category: Desserts & Bakery (vs Burgers & Fast Food),-0.0525,-0.0146,0.0146,0.06,0.0005
+weather: Rain (vs Clear),-0.0332,-0.0141,0.0141,0.04,0.0003
+food_category: Healthy & Salads (vs Burgers & Fast Food),-0.0357,-0.0131,0.0131,0.04,0.0004
+weather: Storm (vs Clear),-0.0486,-0.014,0.014,0.03,0.0002
+food_category: Asian & Noodles (vs Burgers & Fast Food),-0.012,-0.0052,0.0052,0.01,0.0001
+food_category: Beverages & Coffee (vs Burgers & Fast Food),-0.0291,-0.0078,0.0078,0.01,0.0001
+food_category: Pizza & Italian (vs Burgers & Fast Food),-0.0145,-0.0069,0.0069,0.01,0.0001
+order_value,0.0002,0.0023,0.0023,0.0,0.0
+is_peak_hour,0.0033,0.0019,0.0019,0.0,0.0
+weather: Cloudy (vs Clear),0.0012,0.0005,0.0005,0.0,0.0
+traffic_level: High (vs Low),-0.0069,-0.0037,0.0037,0.0,0.0
+traffic_level: Medium (vs Low),-0.004,-0.0024,0.0024,0.0,0.0
+traffic_level: Severe (vs Low),-0.0034,-0.0012,0.0012,0.0,0.0
+food_category: Indian & Biryani (vs Burgers & Fast Food),0.0052,0.0023,0.0023,0.0,0.0
+food_category: Mexican & Tacos (vs Burgers & Fast Food),0.0009,0.0003,0.0003,0.0,0.0

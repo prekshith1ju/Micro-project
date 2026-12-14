@@ -1,0 +1,9 @@
+food_category,orders,revenue,avg_order_value,avg_prep_time,avg_delivery_time,avg_rating,order_share_pct,revenue_share_pct,late_rate_pct
+Burgers & Fast Food,2716,80168.59,29.52,16.29,35.25,4.19,22.63,19.89,64.95
+Pizza & Italian,2215,89915.75,40.59,20.86,40.05,4.12,18.46,22.31,66.55
+Indian & Biryani,1827,70540.76,38.61,23.69,43.11,4.11,15.22,17.5,64.37
+Asian & Noodles,1791,65391.0,36.51,19.33,38.31,4.14,14.92,16.22,65.05
+Healthy & Salads,1189,38911.47,32.73,15.81,34.97,4.16,9.91,9.65,65.01
+Mexican & Tacos,997,30681.01,30.77,17.19,36.57,4.17,8.31,7.61,64.89
+Desserts & Bakery,659,15370.06,23.32,13.36,32.5,4.2,5.49,3.81,62.06
+Beverages & Coffee,606,12129.27,20.02,12.13,31.45,4.2,5.05,3.01,58.58

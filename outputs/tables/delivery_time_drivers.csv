@@ -1,0 +1,28 @@
+feature,raw_effect,std_beta,abs_std_beta,importance_pct,r2_drop
+distance_km,3.2828,0.7794,0.7794,62.9,1.2158
+food_category: Indian & Biryani (vs Burgers & Fast Food),7.3221,0.2344,0.2344,5.73,0.1107
+weather: Storm (vs Clear),10.7431,0.2257,0.2257,5.28,0.1021
+weather: Rain (vs Clear),6.1593,0.19,0.19,3.73,0.0722
+is_peak_hour,4.1284,0.1787,0.1787,3.36,0.0648
+item_count,1.3604,0.175,0.175,3.2,0.0619
+traffic_level: High (vs Low),4.4128,0.1729,0.1729,3.11,0.0601
+traffic_level: Severe (vs Low),6.451,0.1599,0.1599,2.65,0.0513
+food_category: Pizza & Italian (vs Burgers & Fast Food),4.5212,0.1563,0.1563,2.52,0.0487
+vehicle_type: Bicycle (vs Scooter),6.5002,0.1561,0.1561,2.49,0.0482
+traffic_level: Medium (vs Low),2.2131,0.095,0.095,0.96,0.0185
+food_category: Asian & Noodles (vs Burgers & Fast Food),2.8412,0.0902,0.0902,0.84,0.0162
+food_category: Beverages & Coffee (vs Burgers & Fast Food),-4.5637,-0.089,0.089,0.81,0.0156
+vehicle_type: Car (vs Scooter),2.4418,0.0831,0.0831,0.71,0.0137
+vehicle_type: E-Bike (vs Scooter),1.9598,0.0768,0.0768,0.63,0.0121
+food_category: Desserts & Bakery (vs Burgers & Fast Food),-3.0141,-0.0612,0.0612,0.41,0.008
+courier_experience_months,-0.0258,-0.0381,0.0381,0.14,0.0027
+weather: Cloudy (vs Clear),1.0259,0.0347,0.0347,0.13,0.0025
+location: Northgate Industrial (vs Downtown Core),-1.4878,-0.0329,0.0329,0.11,0.0021
+location: Westside Suburbs (vs Downtown Core),-1.0074,-0.033,0.033,0.11,0.0021
+is_weekend,0.5825,0.0233,0.0233,0.06,0.0011
+location: Eastside Residential (vs Downtown Core),-0.8168,-0.023,0.023,0.05,0.001
+food_category: Mexican & Tacos (vs Burgers & Fast Food),0.8151,0.02,0.02,0.04,0.0008
+food_category: Healthy & Salads (vs Burgers & Fast Food),-0.5228,-0.0139,0.0139,0.02,0.0004
+location: University District (vs Downtown Core),-0.2784,-0.0092,0.0092,0.01,0.0002
+location: Harborfront (vs Downtown Core),-0.1629,-0.004,0.004,0.0,0.0
+location: Midtown Tech Hub (vs Downtown Core),0.0094,0.0003,0.0003,0.0,0.0

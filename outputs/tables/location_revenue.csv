@@ -1,0 +1,8 @@
+location,orders,unique_customers,revenue,avg_order_value,avg_distance_km,avg_delivery_time,avg_rating,revenue_share_pct,order_share_pct,revenue_per_customer,late_rate_pct
+Downtown Core,2642,764,92781.47,35.12,2.86,34.26,4.19,23.02,22.02,121.44,70.51
+Midtown Tech Hub,2311,699,87218.8,37.74,3.6,36.16,4.17,21.64,19.26,124.78,68.07
+Westside Suburbs,1937,612,66610.66,34.39,6.08,41.84,4.07,16.52,16.14,108.84,59.94
+University District,1963,575,51744.79,26.36,3.34,34.3,4.25,12.84,16.36,89.99,62.91
+Eastside Residential,1348,438,42498.09,31.53,5.35,39.62,4.14,10.54,11.23,97.03,60.83
+Harborfront,1005,362,37135.72,36.95,4.7,38.75,4.14,9.21,8.38,102.58,63.08
+Northgate Industrial,794,272,25118.38,31.64,7.09,44.76,3.98,6.23,6.62,92.35,60.08

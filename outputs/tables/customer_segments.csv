@@ -1,0 +1,5 @@
+segment,customers,total_orders,total_revenue,avg_order_value,avg_delivery_time,avg_rating,avg_categories,customer_share_pct,order_share_pct,revenue_share_pct
+1 Order (One-Time),367,367,12548.67,34.19,38.02,4.2,1.0,16.9,3.06,3.11
+2-3 Orders (Occasional),556,1378,46271.19,33.55,37.25,4.15,1.8,25.6,11.48,11.48
+4-7 Orders (Regular),759,4031,134695.01,33.41,37.6,4.16,2.77,34.94,33.59,33.41
+8+ Orders (Power User),490,6224,209593.04,33.51,37.62,4.15,4.28,22.56,51.87,51.99
