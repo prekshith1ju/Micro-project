@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Food Delivery Time & Customer Behavior Analysis
 
 End-to-end Python analytics pipeline and self-contained interactive HTML dashboard analyzing food delivery operations, customer ordering behavior, and the root-cause factors driving delivery times and customer satisfaction.
@@ -36,3 +37,6 @@ Open `outputs/dashboard.html` in any web browser to explore the interactive char
 ## Custom Dataset Schema
 Required columns: `order_id`, `customer_id`, `order_timestamp`, `location`, `food_category`, `order_value`, `delivery_time_min`, `customer_rating`.
 Optional operational columns (imputed with defaults if omitted): `distance_km`, `weather`, `traffic_level`, `vehicle_type`, `prep_time_min`, `transit_time_min`, `estimated_time_min`, `delivery_delay_min`, `item_count`, `discount_pct`, `courier_experience_months`, `order_issue`.
+=======
+# Micro-project.
+>>>>>>> aaef84dcd07d24c838606b71eba4fd91b877af26
